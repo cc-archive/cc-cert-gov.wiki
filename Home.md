@@ -1,1 +1,1 @@
-Welcome to the cc-cert-gov wiki!
+Docs over yonder https://github.com/creativecommons/cc-cert-core/wiki
